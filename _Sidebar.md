@@ -1,5 +1,6 @@
 * **Getting Started**
   * [[Installation]]
+  * [[End-user]]
   * [[Domain]]
 * **Clients**
   * [[Tracker]]

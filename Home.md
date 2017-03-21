@@ -1,1 +1,1 @@
-Welcome to the leak wiki!
+This documentation covers the newest version of the Leak library and its end-user tools.

@@ -1,6 +1,7 @@
 * **Getting Started**
   * [[Installation]]
   * [[End-user]]
+  * [[License]]
   * [[Domain]]
 * **Clients**
   * [[Tracker]]

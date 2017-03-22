@@ -4,10 +4,13 @@
   * [[License]]
   * [[Domain]]
 * **Clients**
-  * [[Tracker]]
-  * [[Peer]]
+  * [[Introduction]]
+  * [[Notifications]]
+  * [[TrackerClient]]
+  * [[PeerClient]]
   * [[SwarmClient]]
 * **Components**
+  * [[Introduction]]
   * **Data**
     * [[Data.Get]]
     * [[Data.Map]]

@@ -9,3 +9,4 @@ Like in any other libraries, frameworks or applications the leak library defines
 ### peer-state ###
 ### peer-address ###
 ### tracker ###
+### swarm ###

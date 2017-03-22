@@ -6,7 +6,7 @@
 * **Clients**
   * [[Tracker]]
   * [[Peer]]
-  * [[Swarm]]
+  * [[SwarmClient]]
 * **Components**
   * **Data**
     * [[Data.Get]]

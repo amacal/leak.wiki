@@ -6,9 +6,9 @@
 * **Clients**
   * [[Introduction]]
   * [[Notifications]]
-  * [[TrackerClient]]
-  * [[PeerClient]]
-  * [[SwarmClient]]
+  * [[Client.Peer]]
+  * [[Client.Swarm]]
+  * [[Client.Tracker]]
 * **Components**
   * [[Introduction]]
   * **Data**

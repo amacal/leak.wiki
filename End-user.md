@@ -12,7 +12,7 @@ leak.exe download --hash 73b38c5f82a28d47efef94c04d0a839b180f9ca0
 
 ### additional options ###
 ```
---connector (on|off) (default: on)
+ --connector (on|off) (default: on)
 
      Actively search for peers and connect to them.
 

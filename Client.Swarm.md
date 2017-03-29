@@ -11,3 +11,13 @@ FileHash hash = FileHash.Parse("883c6f02fc46188ac17ea49c13c3e9d97413a5a2");
 
 SwarmHelper.Download(destination, hash, tracker, callback);
 ```
+## Seeding ##
+```csharp
+string destination = "d:\\leak";
+NotificationCallback callback = Console.WriteLine;
+
+string tracker = "http://bttracker.debian.org:6969/announce";
+FileHash hash = FileHash.Parse("883c6f02fc46188ac17ea49c13c3e9d97413a5a2");
+
+SwarmHelper.Seed(destination, hash, tracker, callback);
+```
